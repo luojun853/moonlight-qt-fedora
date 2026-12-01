@@ -1,7 +1,7 @@
 %global debug_package       %{nil}
 
 Name:        moonlight-qt-qiin2333
-Version:     6.5.8
+Version:     6.5.9
 Release:     1%{?dist}
 Summary:     Open source PC client for NVIDIA GameStream and Sunshine (qiin2333 fork with extra features)
 
@@ -102,6 +102,8 @@ install -Dpm 0644 h264bitstream/LICENSE $RPM_BUILD_ROOT%{_licensedir}/%{name}/LI
 %license %{_licensedir}/%{name}/LICENSE.h264bitstream
 
 %changelog
+* Tue Dec 01 2026 Jemn853 <as853472853@gmail.com> - 6.5.9-1
+- Update to 6.5.9
 * Sun Nov 29 2026 Jemn853 <as853472853@gmail.com> - 6.5.8-1
 - Update to 6.5.8
 * Sun Nov 22 2026 Jemn853 <as853472853@gmail.com> - 6.5.7-1
